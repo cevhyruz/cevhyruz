@@ -12,8 +12,9 @@
 <!-- REPOS:START -->
 | Repo | Description | Language | Stars |
 |------|-------------|----------|-------|
-| [bash-tui](https://github.com/cevhyruz/bash-tui) | A TUI library for bash scripts | Shell | ⭐ 1 |
 | [dotfiles](https://github.com/cevhyruz/dotfiles) | My personal development environment | Shell | ⭐ 11 |
+| [UserScripts](https://github.com/cevhyruz/UserScripts) | TamperMonkey / GreaseMonkey User scripts | - | ⭐ 0 |
+| [bash-tui](https://github.com/cevhyruz/bash-tui) | A TUI library for bash scripts | Shell | ⭐ 1 |
 | [notes](https://github.com/cevhyruz/notes) | The journey of improving myself starts by documenting it early | - | ⭐ 0 |
 | [dprs-server](https://github.com/cevhyruz/dprs-server) | API service for dprs | JavaScript | ⭐ 2 |
 | [dprs-client](https://github.com/cevhyruz/dprs-client) | Digital Pet Registration System client | TypeScript | ⭐ 0 |
